@@ -4,7 +4,7 @@
 
 In building a tracked vehicle with two motors, logic is needed to translate a desired movement (forward, turn left ...) into physical values for the left and right motors to achieve this goal. This method of movement control is also know as **Skid Steering**
 
-### Implementation
+### Python Implementation
 
 _Logical input actions_
 
